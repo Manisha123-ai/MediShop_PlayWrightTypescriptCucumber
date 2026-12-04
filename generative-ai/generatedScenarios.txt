@@ -1,0 +1,42 @@
+Feature: Login functionality
+
+  Scenario: Successful login with valid credentials
+    Given User is on the login page
+    When User enters "Email" with valid email
+    And User enters "Password" with valid password
+    And User clicks the login button
+    Then User should be redirected to the dashboard
+
+  Scenario: Successful login with Remember Me checked
+    Given User is on the login page
+    When User enters "Email" with valid email
+    And User enters "Password" with valid password
+    And User selects the remember me checkbox
+    And User clicks the login button
+    Then User should be redirected to the dashboard
+
+  Scenario: Successful logout after login
+    Given User is logged in
+    When User clicks the logout button
+    Then User should be redirected to the login page
+
+  Scenario: Unsuccessful login with invalid email
+    Given User is on the login page
+    When User enters "Email" with invalid email
+    And User enters "Password" with valid password
+    And User clicks the login button
+    Then User should see an error message
+
+  Scenario: Unsuccessful login with incorrect password
+    Given User is on the login page
+    When User enters "Email" with valid email
+    And User enters "Password" with incorrect password
+    And User clicks the login button
+    Then User should see an error message
+
+  Scenario: Unsuccessful login with empty fields
+    Given User is on the login page
+    When User leaves "Email" empty
+    And User leaves "Password" empty
+    And User clicks the login button
+    Then User should see a validation error

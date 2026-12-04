@@ -1,0 +1,26 @@
+
+{
+  "vitaminC": {
+    "productId": "p3",
+    "productName": "Vitamin C 1000mg",
+    "price": 8.00
+  },
+  "dolo": {
+    "productId": "p6",
+    "productName": "Dolo 650",
+    "price": 30.91
+  },
+  "quantity": {
+    "increased": 2,
+    "decreased": 1
+  },
+  "invalidPromoCode": {
+    "code": "INVALID123"
+  },
+  "orderSummary": {
+    "subtotal": 38.91,
+    "shipping": 4.99,
+    "tax": 3.11,
+    "total": 47.01
+  }
+}

@@ -1,0 +1,15 @@
+
+{
+  "cucumber.features": [
+    "features/**/*.feature"
+  ],
+  "cucumber.glue": [
+    "stepDefinitions/**/*.ts",
+    "utils/**/*.ts"
+  ],
+  "chat.agent.enabled": true,
+  "chat.agentFilesLocations": {
+    ".github/agents": true
+  },
+  "chat.agentHost.agentDebugLog.enabled": true
+}

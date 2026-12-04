@@ -1,0 +1,192 @@
+- generic [active] [ref=f5e1]:
+  - link "Skip to main content" [ref=f5e2] [cursor=pointer]:
+    - /url: "#main_content"
+  - banner [ref=f5e3]:
+    - generic [ref=f5e4]:
+      - link "MediShop home" [ref=f5e5] [cursor=pointer]:
+        - /url: home.html
+        - generic [ref=f5e6]:
+          - generic [ref=f5e7]: MediShop
+          - generic [ref=f5e8]: by Way2Automation
+      - search [ref=f5e9]:
+        - generic [ref=f5e10]: Search medicines
+        - searchbox "Search medicines" [ref=f5e11]
+      - navigation "Primary" [ref=f5e12]:
+        - link "Home" [ref=f5e13] [cursor=pointer]:
+          - /url: home.html
+        - link "Shop" [ref=f5e14] [cursor=pointer]:
+          - /url: products.html
+        - link "Orders" [ref=f5e15] [cursor=pointer]:
+          - /url: orders.html
+        - link "Wellness" [ref=f5e16] [cursor=pointer]:
+          - /url: wellness.html
+      - generic [ref=f5e17]:
+        - link "Shopping cart, 2 items" [ref=f5e18] [cursor=pointer]:
+          - /url: cart.html
+          - generic [ref=f5e23]: "2"
+        - button "Account menu for Rahul Arora" [ref=f5e25] [cursor=pointer]: RA
+  - main [ref=f5e26]:
+    - generic [ref=f5e27]:
+      - navigation "Breadcrumb" [ref=f5e28]:
+        - list [ref=f5e29]:
+          - listitem [ref=f5e30]:
+            - link "Home" [ref=f5e31] [cursor=pointer]:
+              - /url: home.html
+          - listitem [ref=f5e32]:
+            - text: /
+            - generic [ref=f5e33]: Cart
+      - generic [ref=f5e34]:
+        - generic [ref=f5e35]:
+          - heading "Your cart" [level=1] [ref=f5e36]
+          - paragraph [ref=f5e37]: 2 items from 2 products
+        - button "Clear cart" [ref=f5e38] [cursor=pointer]
+      - generic [ref=f5e39]:
+        - region "Items" [ref=f5e40]:
+          - generic [ref=f5e41]:
+            - heading "Items" [level=2] [ref=f5e42]
+            - link "Continue shopping" [ref=f5e43] [cursor=pointer]:
+              - /url: products.html
+          - table "Products currently in your cart" [ref=f5e45]:
+            - caption [ref=f5e46]: Products currently in your cart
+            - rowgroup [ref=f5e47]:
+              - row [ref=f5e48]:
+                - columnheader "Product" [ref=f5e49]
+                - columnheader "Unit price" [ref=f5e50]
+                - columnheader "Quantity" [ref=f5e51]
+                - columnheader "Total" [ref=f5e52]
+                - columnheader "Actions" [ref=f5e53]
+            - rowgroup [ref=f5e55]:
+              - row [ref=f5e56]:
+                - cell "Vitamin C 1000mg Vitamin C 1000mg Tablets - 60 Count" [ref=f5e57]:
+                  - generic [ref=f5e58]:
+                    - img "Vitamin C 1000mg" [ref=f5e59]
+                    - generic [ref=f5e60]:
+                      - link "Vitamin C 1000mg" [ref=f5e61] [cursor=pointer]:
+                        - /url: product.html?id=p3
+                      - generic [ref=f5e62]: Tablets - 60 Count
+                - cell "$8.00" [ref=f5e63]
+                - cell [ref=f5e64]:
+                  - generic [ref=f5e65]:
+                    - button "Decrease quantity of Vitamin C 1000mg" [ref=f5e66] [cursor=pointer]
+                    - spinbutton "Quantity of Vitamin C 1000mg" [ref=f5e68]: "1"
+                    - button "Increase quantity of Vitamin C 1000mg" [ref=f5e69] [cursor=pointer]
+                - cell [ref=f5e72]:
+                  - strong [ref=f5e73]: $8.00
+                - cell [ref=f5e74]:
+                  - button "Remove Vitamin C 1000mg from cart" [ref=f5e75] [cursor=pointer]
+              - row [ref=f5e80]:
+                - cell "Dolo 650 Dolo 650 Tablets - 10 Count" [ref=f5e81]:
+                  - generic [ref=f5e82]:
+                    - img "Dolo 650" [ref=f5e83]
+                    - generic [ref=f5e84]:
+                      - link "Dolo 650" [ref=f5e85] [cursor=pointer]:
+                        - /url: product.html?id=p6
+                      - generic [ref=f5e86]: Tablets - 10 Count
+                - cell "$30.91" [ref=f5e87]
+                - cell [ref=f5e88]:
+                  - generic [ref=f5e89]:
+                    - button "Decrease quantity of Dolo 650" [ref=f5e90] [cursor=pointer]
+                    - spinbutton "Quantity of Dolo 650" [ref=f5e92]: "1"
+                    - button "Increase quantity of Dolo 650" [ref=f5e93] [cursor=pointer]
+                - cell [ref=f5e96]:
+                  - strong [ref=f5e97]: $30.91
+                - cell [ref=f5e98]:
+                  - button "Remove Dolo 650 from cart" [ref=f5e99] [cursor=pointer]
+        - complementary [ref=f5e104]:
+          - generic [ref=f5e105]:
+            - heading "Order summary" [level=2] [ref=f5e107]
+            - generic [ref=f5e108]:
+              - generic [ref=f5e110]:
+                - generic [ref=f5e111]: Promo code
+                - generic [ref=f5e112]:
+                  - textbox "Promo code" [ref=f5e113]:
+                    - /placeholder: e.g. WAY2SAVE
+                  - button "Apply" [ref=f5e114] [cursor=pointer]
+              - generic [ref=f5e115]:
+                - generic [ref=f5e116]:
+                  - term [ref=f5e117]: Subtotal
+                  - definition [ref=f5e118]: $38.91
+                - generic [ref=f5e119]:
+                  - term [ref=f5e120]: Shipping
+                  - definition [ref=f5e121]: $4.99
+                - generic [ref=f5e122]:
+                  - term [ref=f5e123]: Tax (8%)
+                  - definition [ref=f5e124]: $3.11
+                - generic [ref=f5e125]:
+                  - term [ref=f5e126]: Total
+                  - definition [ref=f5e127]: $47.01
+              - button "Secure checkout" [ref=f5e128] [cursor=pointer]
+              - paragraph [ref=f5e129]:
+                - generic [ref=f5e134]: Demo checkout — no payment is taken and no card details are stored.
+          - generic [ref=f5e136]:
+            - heading "Try these promo codes" [level=3] [ref=f5e137]
+            - list [ref=f5e138]:
+              - listitem [ref=f5e139]:
+                - code [ref=f5e140]: WAY2SAVE
+                - text: — 10% off your order
+              - listitem [ref=f5e141]:
+                - code [ref=f5e142]: MEDI50
+                - text: — $50 off orders over $200
+              - listitem [ref=f5e143]:
+                - code [ref=f5e144]: FREESHIP
+                - text: — free express shipping
+  - contentinfo [ref=f5e145]:
+    - generic [ref=f5e146]:
+      - generic [ref=f5e147]:
+        - generic [ref=f5e148]:
+          - link "MediShop by Way2Automation" [ref=f5e149] [cursor=pointer]:
+            - /url: home.html
+            - generic [ref=f5e150]:
+              - generic [ref=f5e151]: MediShop
+              - generic [ref=f5e152]: by Way2Automation
+          - paragraph [ref=f5e153]: A practice pharmacy storefront built for teaching UI test automation. No real medicines, payments or personal data are involved.
+        - generic [ref=f5e154]:
+          - heading "Shop" [level=4] [ref=f5e155]
+          - list [ref=f5e156]:
+            - listitem [ref=f5e157]:
+              - link "All medicines" [ref=f5e158] [cursor=pointer]:
+                - /url: products.html
+            - listitem [ref=f5e159]:
+              - link "Pain relief" [ref=f5e160] [cursor=pointer]:
+                - /url: products.html?category=Pain%20Relief
+            - listitem [ref=f5e161]:
+              - link "Devices" [ref=f5e162] [cursor=pointer]:
+                - /url: products.html?category=Devices
+            - listitem [ref=f5e163]:
+              - link "Best value" [ref=f5e164] [cursor=pointer]:
+                - /url: products.html?sort=price-asc
+        - generic [ref=f5e165]:
+          - heading "Account" [level=4] [ref=f5e166]
+          - list [ref=f5e167]:
+            - listitem [ref=f5e168]:
+              - link "My profile" [ref=f5e169] [cursor=pointer]:
+                - /url: profile.html
+            - listitem [ref=f5e170]:
+              - link "Order history" [ref=f5e171] [cursor=pointer]:
+                - /url: orders.html
+            - listitem [ref=f5e172]:
+              - link "My prescriptions" [ref=f5e173] [cursor=pointer]:
+                - /url: prescriptions.html
+            - listitem [ref=f5e174]:
+              - link "Payment methods" [ref=f5e175] [cursor=pointer]:
+                - /url: payment-methods.html
+            - listitem [ref=f5e176]:
+              - link "Delivery addresses" [ref=f5e177] [cursor=pointer]:
+                - /url: addresses.html
+            - listitem [ref=f5e178]:
+              - link "Settings" [ref=f5e179] [cursor=pointer]:
+                - /url: settings.html
+        - generic [ref=f5e180]:
+          - heading "Practice" [level=4] [ref=f5e181]
+          - list [ref=f5e182]:
+            - listitem [ref=f5e183]:
+              - link "Locator reference" [ref=f5e184] [cursor=pointer]:
+                - /url: locators.html
+            - listitem [ref=f5e185]:
+              - link "Way2Automation" [ref=f5e186] [cursor=pointer]:
+                - /url: https://www.way2automation.com
+            - listitem [ref=f5e187]:
+              - button "Reset demo data" [ref=f5e188] [cursor=pointer]
+      - generic [ref=f5e189]:
+        - generic [ref=f5e190]: © 2026 MediShop demo · Built by Way2Automation for automation training
+        - generic [ref=f5e191]: Web v1.0.0

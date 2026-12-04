@@ -1,0 +1,35 @@
+
+{
+  "validLogin": {
+    "email": "trainer@way2automation.com",
+    "password": "way2automation"
+  },
+  "invalidEmail": {
+    "email": "invalid@gmail.com",
+    "password": "way2automation"
+  },
+  "invalidPassword": {
+    "email": "trainer@way2automation.com",
+    "password": "wrong123"
+  },
+  "invalidCredentials": {
+    "email": "invalid@gmail.com",
+    "password": "wrong123"
+  },
+  "emptyEmail": {
+    "email": "",
+    "password": "way2automation"
+  },
+  "emptyPassword": {
+    "email": "trainer@way2automation.com",
+    "password": ""
+  },
+  "invalidEmailFormat": {
+    "email": "invalidemail",
+    "password": "way2automation"
+  },
+  "emptyCredentials": {
+    "email": "",
+    "password": ""
+  }
+}

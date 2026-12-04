@@ -1,0 +1,163 @@
+- generic [active] [ref=f3e1]:
+  - link "Skip to main content" [ref=f3e2] [cursor=pointer]:
+    - /url: "#main_content"
+  - banner [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - link "MediShop home" [ref=f3e5] [cursor=pointer]:
+        - /url: home.html
+        - generic [ref=f3e6]:
+          - generic [ref=f3e7]: MediShop
+          - generic [ref=f3e8]: by Way2Automation
+      - search [ref=f3e9]:
+        - generic [ref=f3e10]: Search medicines
+        - searchbox "Search medicines" [ref=f3e11]
+      - navigation "Primary" [ref=f3e12]:
+        - link "Home" [ref=f3e13] [cursor=pointer]:
+          - /url: home.html
+        - link "Shop" [ref=f3e14] [cursor=pointer]:
+          - /url: products.html
+        - link "Orders" [ref=f3e15] [cursor=pointer]:
+          - /url: orders.html
+        - link "Wellness" [ref=f3e16] [cursor=pointer]:
+          - /url: wellness.html
+      - generic [ref=f3e17]:
+        - link "Shopping cart, 0 items" [ref=f3e18] [cursor=pointer]:
+          - /url: cart.html
+        - button "Account menu for Rahul Arora" [ref=f3e24] [cursor=pointer]: RA
+  - main [ref=f3e25]:
+    - generic [ref=f3e26]:
+      - navigation "Breadcrumb" [ref=f3e27]:
+        - list [ref=f3e28]:
+          - listitem [ref=f3e29]:
+            - link "Home" [ref=f3e30] [cursor=pointer]:
+              - /url: home.html
+          - listitem [ref=f3e31]:
+            - text: /
+            - generic [ref=f3e32]: Orders
+      - generic [ref=f3e33]:
+        - heading "Your orders" [level=1] [ref=f3e34]
+        - paragraph [ref=f3e35]: Every order placed from this browser, newest first.
+      - generic [ref=f3e38]:
+        - generic [ref=f3e39]:
+          - generic [ref=f3e40]: Search orders
+          - searchbox "Search orders" [ref=f3e41]
+        - generic [ref=f3e42]:
+          - generic [ref=f3e43]: Filter by status
+          - combobox "Filter by status" [ref=f3e44]:
+            - option "All statuses" [selected]
+            - option "Processing"
+            - option "Pending signature"
+            - option "Shipped"
+            - option "Delivered"
+            - option "Cancelled"
+        - button "Reset" [ref=f3e45] [cursor=pointer]
+      - status [ref=f3e46]: 4 orders found
+      - generic [ref=f3e47]:
+        - article [ref=f3e48]:
+          - generic [ref=f3e49]:
+            - paragraph [ref=f3e50]: "Order #MS-9506-GL"
+            - generic [ref=f3e51]:
+              - strong [ref=f3e52]: Nov 27, 2026
+              - generic [ref=f3e53]: Processing
+            - paragraph [ref=f3e54]: Vitamin C 1000mg, Dolo 650
+          - generic [ref=f3e55]:
+            - generic [ref=f3e56]: Total
+            - generic [ref=f3e57]: $47.01
+            - link "View details" [ref=f3e58] [cursor=pointer]:
+              - /url: order-details.html?id=MS-9506-GL
+        - article [ref=f3e59]:
+          - generic [ref=f3e60]:
+            - paragraph [ref=f3e61]: "Order #MS-8492-AX"
+            - generic [ref=f3e62]:
+              - strong [ref=f3e63]: Oct 24, 2023
+              - generic [ref=f3e64]: Delivered
+            - paragraph [ref=f3e65]: Lisinopril 20mg, Atorvastatin 40mg
+          - generic [ref=f3e66]:
+            - generic [ref=f3e67]: Total
+            - generic [ref=f3e68]: $42.50
+            - link "View details" [ref=f3e69] [cursor=pointer]:
+              - /url: order-details.html?id=MS-8492-AX
+        - article [ref=f3e70]:
+          - generic [ref=f3e71]:
+            - paragraph [ref=f3e72]: "Order #MS-9102-BY"
+            - generic [ref=f3e73]:
+              - strong [ref=f3e74]: Oct 28, 2023
+              - generic [ref=f3e75]: Pending Signature
+            - paragraph [ref=f3e76]: Amoxicillin 500mg
+          - generic [ref=f3e77]:
+            - generic [ref=f3e78]: Total
+            - generic [ref=f3e79]: $18.00
+            - link "View details" [ref=f3e80] [cursor=pointer]:
+              - /url: order-details.html?id=MS-9102-BY
+        - article [ref=f3e81]:
+          - generic [ref=f3e82]:
+            - paragraph [ref=f3e83]: "Order #MS-9255-CZ"
+            - generic [ref=f3e84]:
+              - strong [ref=f3e85]: Nov 02, 2023
+              - generic [ref=f3e86]: Processing
+            - paragraph [ref=f3e87]: Daily Multivitamin Supplement, Vitamin D3
+          - generic [ref=f3e88]:
+            - generic [ref=f3e89]: Total
+            - generic [ref=f3e90]: $35.99
+            - link "View details" [ref=f3e91] [cursor=pointer]:
+              - /url: order-details.html?id=MS-9255-CZ
+  - contentinfo [ref=f3e92]:
+    - generic [ref=f3e93]:
+      - generic [ref=f3e94]:
+        - generic [ref=f3e95]:
+          - link "MediShop by Way2Automation" [ref=f3e96] [cursor=pointer]:
+            - /url: home.html
+            - generic [ref=f3e97]:
+              - generic [ref=f3e98]: MediShop
+              - generic [ref=f3e99]: by Way2Automation
+          - paragraph [ref=f3e100]: A practice pharmacy storefront built for teaching UI test automation. No real medicines, payments or personal data are involved.
+        - generic [ref=f3e101]:
+          - heading "Shop" [level=4] [ref=f3e102]
+          - list [ref=f3e103]:
+            - listitem [ref=f3e104]:
+              - link "All medicines" [ref=f3e105] [cursor=pointer]:
+                - /url: products.html
+            - listitem [ref=f3e106]:
+              - link "Pain relief" [ref=f3e107] [cursor=pointer]:
+                - /url: products.html?category=Pain%20Relief
+            - listitem [ref=f3e108]:
+              - link "Devices" [ref=f3e109] [cursor=pointer]:
+                - /url: products.html?category=Devices
+            - listitem [ref=f3e110]:
+              - link "Best value" [ref=f3e111] [cursor=pointer]:
+                - /url: products.html?sort=price-asc
+        - generic [ref=f3e112]:
+          - heading "Account" [level=4] [ref=f3e113]
+          - list [ref=f3e114]:
+            - listitem [ref=f3e115]:
+              - link "My profile" [ref=f3e116] [cursor=pointer]:
+                - /url: profile.html
+            - listitem [ref=f3e117]:
+              - link "Order history" [ref=f3e118] [cursor=pointer]:
+                - /url: orders.html
+            - listitem [ref=f3e119]:
+              - link "My prescriptions" [ref=f3e120] [cursor=pointer]:
+                - /url: prescriptions.html
+            - listitem [ref=f3e121]:
+              - link "Payment methods" [ref=f3e122] [cursor=pointer]:
+                - /url: payment-methods.html
+            - listitem [ref=f3e123]:
+              - link "Delivery addresses" [ref=f3e124] [cursor=pointer]:
+                - /url: addresses.html
+            - listitem [ref=f3e125]:
+              - link "Settings" [ref=f3e126] [cursor=pointer]:
+                - /url: settings.html
+        - generic [ref=f3e127]:
+          - heading "Practice" [level=4] [ref=f3e128]
+          - list [ref=f3e129]:
+            - listitem [ref=f3e130]:
+              - link "Locator reference" [ref=f3e131] [cursor=pointer]:
+                - /url: locators.html
+            - listitem [ref=f3e132]:
+              - link "Way2Automation" [ref=f3e133] [cursor=pointer]:
+                - /url: https://www.way2automation.com
+            - listitem [ref=f3e134]:
+              - button "Reset demo data" [ref=f3e135] [cursor=pointer]
+      - generic [ref=f3e136]:
+        - generic [ref=f3e137]: © 2026 MediShop demo · Built by Way2Automation for automation training
+        - generic [ref=f3e138]: Web v1.0.0

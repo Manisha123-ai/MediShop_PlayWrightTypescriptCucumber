@@ -1,0 +1,65 @@
+- generic [ref=f3e2]:
+  - complementary [ref=f3e3]:
+    - link "MediShop by Way2Automation" [ref=f3e4] [cursor=pointer]:
+      - /url: index.html
+      - generic [ref=f3e5]:
+        - generic [ref=f3e6]: MediShop
+        - generic [ref=f3e7]: by Way2Automation
+    - generic [ref=f3e8]:
+      - heading "The pharmacy storefront built for test automation." [level=2] [ref=f3e9]
+      - paragraph [ref=f3e10]: Same catalogue, same flows and the same test IDs as the MediShop Android and iOS apps — so one set of scenarios teaches all three.
+      - list [ref=f3e11]:
+        - listitem [ref=f3e12]:
+          - generic [ref=f3e16]:
+            - text: Stable
+            - code [ref=f3e17]: data-testid
+            - text: ", labels and ARIA roles on every control"
+        - listitem [ref=f3e18]:
+          - generic [ref=f3e22]:
+            - text: Persisted login for
+            - code [ref=f3e23]: storageState
+            - text: practice
+        - listitem [ref=f3e24]:
+          - generic [ref=f3e28]: Full cart, checkout and order-history journey
+    - paragraph [ref=f3e29]: Demo environment · no real prescriptions, payments or personal data.
+  - main [ref=f3e30]:
+    - generic [ref=f3e31]:
+      - heading "Welcome back" [level=1] [ref=f3e32]
+      - paragraph [ref=f3e33]: Sign in to the MediShop practice portal.
+      - status [ref=f3e34]:
+        - generic [ref=f3e37]: Please sign in to continue to that page.
+      - generic [ref=f3e38]:
+        - generic [ref=f3e39]:
+          - generic [ref=f3e40]: Email address
+          - textbox "Email address" [ref=f3e41]:
+            - /placeholder: you@clinic.com
+        - generic [ref=f3e42]:
+          - generic [ref=f3e43]: Password
+          - generic [ref=f3e44]:
+            - textbox "Password" [active] [ref=f3e45]:
+              - /placeholder: Enter your password
+              - text: way2automation
+            - button "Show password" [ref=f3e74] [cursor=pointer]
+        - generic [ref=f3e50]:
+          - generic [ref=f3e51] [cursor=pointer]:
+            - checkbox "Remember me" [ref=f3e52]
+            - generic [ref=f3e53]: Remember me
+          - button "Forgot password?" [ref=f3e54] [cursor=pointer]
+        - button "Sign in" [ref=f3e55] [cursor=pointer]
+      - generic [ref=f3e57]:
+        - strong [ref=f3e58]: Demo credentials
+        - generic [ref=f3e59]:
+          - text: Username
+          - code [ref=f3e60]: trainer@way2automation.com
+        - generic [ref=f3e61]:
+          - text: Password
+          - code [ref=f3e62]: way2automation
+        - button "Fill the form for me" [ref=f3e63] [cursor=pointer]
+      - paragraph [ref=f3e64]: For new practices
+      - paragraph [ref=f3e65]:
+        - text: Don’t have an account?
+        - link "Register your clinic" [ref=f3e66] [cursor=pointer]:
+          - /url: signup.html
+      - paragraph [ref=f3e67]:
+        - link "Browse the catalogue as a guest" [ref=f3e68] [cursor=pointer]:
+          - /url: home.html

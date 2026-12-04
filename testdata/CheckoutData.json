@@ -1,0 +1,23 @@
+
+{
+  "deliveryDetails": {
+    "country": "India",
+    "deliveryMethod": "Standard delivery"
+  },
+  "paymentDetails": {
+    "paymentMethod": "Credit / debit card",
+    "cardNumber": "4242424242424242",
+    "expiryDate": "12/29",
+    "cvv": "123"
+  },
+  "invalidOrder": {
+    "orderId": "INVALID123"
+  },
+
+  "expectedMessages": {
+  "orderConfirmation": "Order confirmed",
+  "noOrdersFound": "No orders found",
+  "noOrdersMatch": "No orders match",
+  "orderStatus": "Processing"
+}
+}

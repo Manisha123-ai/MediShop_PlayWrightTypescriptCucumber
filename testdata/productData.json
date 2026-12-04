@@ -1,0 +1,35 @@
+
+{
+  "fever": {
+    "category": "Fever"
+  },
+  "coldCough": {
+    "category": "Cold & Cough"
+  },
+  "painRelief": {
+    "category": "Pain Relief"
+  },
+  "allergy": {
+    "category": "Allergy"
+  },
+  "diabetes": {
+    "category": "Diabetes"
+  },
+ 
+"invalidProductSearch": {
+  "search": "xyz123invalid"
+},
+"priceLowToHigh" : {
+  "sort": "Price: low to high"
+},
+"priceHighToLow": {
+  "sort": "Price: high to low"
+},
+"customerRating": {
+  "sort": "Customer rating"
+},
+"nameAToZ": {
+  "sort": "Name: A to Z"
+}
+
+}

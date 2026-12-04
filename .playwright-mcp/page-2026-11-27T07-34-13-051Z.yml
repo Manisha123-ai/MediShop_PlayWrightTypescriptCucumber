@@ -1,0 +1,80 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - link "MediShop by Way2Automation" [ref=e4] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=e5]:
+          - generic [ref=e6]: MediShop
+          - generic [ref=e7]: by Way2Automation
+      - generic [ref=e8]:
+        - heading "The pharmacy storefront built for test automation." [level=2] [ref=e9]
+        - paragraph [ref=e10]: Same catalogue, same flows and the same test IDs as the MediShop Android and iOS apps — so one set of scenarios teaches all three.
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - generic [ref=e16]:
+              - text: Stable
+              - code [ref=e17]: data-testid
+              - text: ", labels and ARIA roles on every control"
+          - listitem [ref=e18]:
+            - generic [ref=e22]:
+              - text: Persisted login for
+              - code [ref=e23]: storageState
+              - text: practice
+          - listitem [ref=e24]:
+            - generic [ref=e28]: Full cart, checkout and order-history journey
+      - paragraph [ref=e29]: Demo environment · no real prescriptions, payments or personal data.
+    - main [ref=e30]:
+      - generic [ref=e31]:
+        - heading "Welcome back" [level=1] [ref=e32]
+        - paragraph [ref=e33]: Sign in to the MediShop practice portal.
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e40]: Email address
+            - textbox "Email address" [ref=e41]:
+              - /placeholder: you@clinic.com
+              - text: trainer@way2automation.com
+          - generic [ref=e42]:
+            - generic [ref=e43]: Password
+            - generic [ref=e44]:
+              - textbox "Password" [ref=e45]:
+                - /placeholder: Enter your password
+                - text: way2automation
+              - button "Hide password" [pressed] [ref=e84] [cursor=pointer]
+          - generic [ref=e50]:
+            - generic [ref=e51] [cursor=pointer]:
+              - checkbox "Remember me" [checked] [ref=e52]
+              - generic [ref=e53]: Remember me
+            - button "Forgot password?" [ref=e54] [cursor=pointer]
+          - button "Sign in" [ref=e55] [cursor=pointer]
+        - generic [ref=e57]:
+          - strong [ref=e58]: Demo credentials
+          - generic [ref=e59]:
+            - text: Username
+            - code [ref=e60]: trainer@way2automation.com
+          - generic [ref=e61]:
+            - text: Password
+            - code [ref=e62]: way2automation
+          - button "Fill the form for me" [ref=e63] [cursor=pointer]
+        - paragraph [ref=e64]: For new practices
+        - paragraph [ref=e65]:
+          - text: Don’t have an account?
+          - link "Register your clinic" [ref=e66] [cursor=pointer]:
+            - /url: signup.html
+        - paragraph [ref=e67]:
+          - link "Browse the catalogue as a guest" [ref=e68] [cursor=pointer]:
+            - /url: home.html
+  - dialog "Reset your password" [ref=e69]:
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - heading "Reset your password" [level=2] [ref=e72]
+        - button "Close dialog" [active] [ref=e73] [cursor=pointer]
+      - generic [ref=e76]:
+        - paragraph [ref=e77]: Enter the email on your MediShop account and we’ll send a reset link. This demo does not send real email.
+        - generic [ref=e78]:
+          - generic [ref=e79]: Account email
+          - textbox "Account email" [ref=e80]:
+            - /placeholder: you@clinic.com
+            - text: trainer@way2automation.com
+      - generic [ref=e81]:
+        - button "Cancel" [ref=e82] [cursor=pointer]
+        - button "Send reset link" [ref=e83] [cursor=pointer]

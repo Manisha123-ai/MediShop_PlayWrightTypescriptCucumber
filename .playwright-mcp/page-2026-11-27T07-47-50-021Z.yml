@@ -1,0 +1,143 @@
+- generic [active] [ref=f8e1]:
+  - link "Skip to main content" [ref=f8e2] [cursor=pointer]:
+    - /url: "#main_content"
+  - banner [ref=f8e3]:
+    - generic [ref=f8e4]:
+      - link "MediShop home" [ref=f8e5] [cursor=pointer]:
+        - /url: home.html
+        - generic [ref=f8e6]:
+          - generic [ref=f8e7]: MediShop
+          - generic [ref=f8e8]: by Way2Automation
+      - search [ref=f8e9]:
+        - generic [ref=f8e10]: Search medicines
+        - searchbox "Search medicines" [ref=f8e11]
+      - navigation "Primary" [ref=f8e12]:
+        - link "Home" [ref=f8e13] [cursor=pointer]:
+          - /url: home.html
+        - link "Shop" [ref=f8e14] [cursor=pointer]:
+          - /url: products.html
+        - link "Orders" [ref=f8e15] [cursor=pointer]:
+          - /url: orders.html
+        - link "Wellness" [ref=f8e16] [cursor=pointer]:
+          - /url: wellness.html
+      - generic [ref=f8e17]:
+        - link "Shopping cart, 0 items" [ref=f8e18] [cursor=pointer]:
+          - /url: cart.html
+        - button "Account menu for Rahul Arora" [ref=f8e24] [cursor=pointer]: RA
+  - main [ref=f8e25]:
+    - generic [ref=f8e26]:
+      - list [ref=f8e27]:
+        - listitem [ref=f8e28]:
+          - generic [ref=f8e29]: "1"
+          - text: Cart
+        - listitem [aria-hidden] [ref=f8e30]
+        - listitem [ref=f8e31]:
+          - generic [ref=f8e32]: "2"
+          - text: Delivery & payment
+        - listitem [aria-hidden] [ref=f8e33]
+        - listitem [ref=f8e34]:
+          - generic [ref=f8e35]: "3"
+          - text: Confirmation
+      - generic [ref=f8e38]:
+        - heading "Order confirmed" [level=1] [ref=f8e43]
+        - paragraph [ref=f8e44]: Thanks — we’ve received your order and our pharmacy team is preparing it now. A confirmation email is on its way.
+        - generic [ref=f8e46]:
+          - generic [ref=f8e47]:
+            - term [ref=f8e48]: Order ID
+            - definition [ref=f8e49]:
+              - strong [ref=f8e50]: MS-9551-HR
+          - generic [ref=f8e51]:
+            - term [ref=f8e52]: Order date
+            - definition [ref=f8e53]: Nov 27, 2026
+          - generic [ref=f8e54]:
+            - term [ref=f8e55]: Payment method
+            - definition [ref=f8e56]: Credit / Debit Card
+          - generic [ref=f8e57]:
+            - term [ref=f8e58]: Estimated delivery
+            - definition [ref=f8e59]: Nov 30, 2026
+          - generic [ref=f8e60]:
+            - term [ref=f8e61]: Delivering to
+            - definition [ref=f8e62]: Rahul Arora, 42 Willow Court, Chandigarh, Punjab, 160022, India
+          - generic [ref=f8e63]:
+            - term [ref=f8e64]: Total paid
+            - definition [ref=f8e65]: $47.01
+        - generic [ref=f8e66]:
+          - generic [ref=f8e67]:
+            - heading "Items in this order" [level=2] [ref=f8e68]
+            - generic [ref=f8e69]: 2 line items
+          - list [ref=f8e71]:
+            - listitem [ref=f8e72]:
+              - generic [ref=f8e73]:
+                - strong [ref=f8e74]: Vitamin C 1000mg
+                - generic [ref=f8e75]: Tablets - 60 Count · Qty 1
+              - generic [ref=f8e76]: $8.00
+            - listitem [ref=f8e77]:
+              - generic [ref=f8e78]:
+                - strong [ref=f8e79]: Dolo 650
+                - generic [ref=f8e80]: Tablets - 10 Count · Qty 1
+              - generic [ref=f8e81]: $30.91
+        - generic [ref=f8e82]:
+          - link "Track order status" [ref=f8e83] [cursor=pointer]:
+            - /url: order-details.html?id=MS-9551-HR
+          - link "Return to pharmacy" [ref=f8e84] [cursor=pointer]:
+            - /url: products.html
+  - contentinfo [ref=f8e85]:
+    - generic [ref=f8e86]:
+      - generic [ref=f8e87]:
+        - generic [ref=f8e88]:
+          - link "MediShop by Way2Automation" [ref=f8e89] [cursor=pointer]:
+            - /url: home.html
+            - generic [ref=f8e90]:
+              - generic [ref=f8e91]: MediShop
+              - generic [ref=f8e92]: by Way2Automation
+          - paragraph [ref=f8e93]: A practice pharmacy storefront built for teaching UI test automation. No real medicines, payments or personal data are involved.
+        - generic [ref=f8e94]:
+          - heading "Shop" [level=4] [ref=f8e95]
+          - list [ref=f8e96]:
+            - listitem [ref=f8e97]:
+              - link "All medicines" [ref=f8e98] [cursor=pointer]:
+                - /url: products.html
+            - listitem [ref=f8e99]:
+              - link "Pain relief" [ref=f8e100] [cursor=pointer]:
+                - /url: products.html?category=Pain%20Relief
+            - listitem [ref=f8e101]:
+              - link "Devices" [ref=f8e102] [cursor=pointer]:
+                - /url: products.html?category=Devices
+            - listitem [ref=f8e103]:
+              - link "Best value" [ref=f8e104] [cursor=pointer]:
+                - /url: products.html?sort=price-asc
+        - generic [ref=f8e105]:
+          - heading "Account" [level=4] [ref=f8e106]
+          - list [ref=f8e107]:
+            - listitem [ref=f8e108]:
+              - link "My profile" [ref=f8e109] [cursor=pointer]:
+                - /url: profile.html
+            - listitem [ref=f8e110]:
+              - link "Order history" [ref=f8e111] [cursor=pointer]:
+                - /url: orders.html
+            - listitem [ref=f8e112]:
+              - link "My prescriptions" [ref=f8e113] [cursor=pointer]:
+                - /url: prescriptions.html
+            - listitem [ref=f8e114]:
+              - link "Payment methods" [ref=f8e115] [cursor=pointer]:
+                - /url: payment-methods.html
+            - listitem [ref=f8e116]:
+              - link "Delivery addresses" [ref=f8e117] [cursor=pointer]:
+                - /url: addresses.html
+            - listitem [ref=f8e118]:
+              - link "Settings" [ref=f8e119] [cursor=pointer]:
+                - /url: settings.html
+        - generic [ref=f8e120]:
+          - heading "Practice" [level=4] [ref=f8e121]
+          - list [ref=f8e122]:
+            - listitem [ref=f8e123]:
+              - link "Locator reference" [ref=f8e124] [cursor=pointer]:
+                - /url: locators.html
+            - listitem [ref=f8e125]:
+              - link "Way2Automation" [ref=f8e126] [cursor=pointer]:
+                - /url: https://www.way2automation.com
+            - listitem [ref=f8e127]:
+              - button "Reset demo data" [ref=f8e128] [cursor=pointer]
+      - generic [ref=f8e129]:
+        - generic [ref=f8e130]: © 2026 MediShop demo · Built by Way2Automation for automation training
+        - generic [ref=f8e131]: Web v1.0.0

@@ -1,0 +1,316 @@
+- generic [active] [ref=f2e1]:
+  - link "Skip to main content" [ref=f2e2] [cursor=pointer]:
+    - /url: "#main_content"
+  - banner [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - link "MediShop home" [ref=f2e5] [cursor=pointer]:
+        - /url: home.html
+        - generic [ref=f2e6]:
+          - generic [ref=f2e7]: MediShop
+          - generic [ref=f2e8]: by Way2Automation
+      - search [ref=f2e9]:
+        - generic [ref=f2e10]: Search medicines
+        - searchbox "Search medicines" [ref=f2e11]
+      - navigation "Primary" [ref=f2e12]:
+        - link "Home" [ref=f2e13] [cursor=pointer]:
+          - /url: home.html
+        - link "Shop" [ref=f2e14] [cursor=pointer]:
+          - /url: products.html
+        - link "Orders" [ref=f2e15] [cursor=pointer]:
+          - /url: orders.html
+        - link "Wellness" [ref=f2e16] [cursor=pointer]:
+          - /url: wellness.html
+      - generic [ref=f2e17]:
+        - link "Shopping cart, 0 items" [ref=f2e18] [cursor=pointer]:
+          - /url: cart.html
+        - button "Account menu for Rahul Arora" [ref=f2e24] [cursor=pointer]: RA
+  - main [ref=f2e25]:
+    - generic [ref=f2e26]:
+      - navigation "Breadcrumb" [ref=f2e27]:
+        - list [ref=f2e28]:
+          - listitem [ref=f2e29]:
+            - link "Home" [ref=f2e30] [cursor=pointer]:
+              - /url: home.html
+          - listitem [ref=f2e31]:
+            - text: /
+            - generic [ref=f2e32]: Shop
+      - generic [ref=f2e33]:
+        - heading "Search medicines" [level=1] [ref=f2e34]
+        - paragraph [ref=f2e35]: 24 products across 14 categories — filter, sort and add to your cart.
+      - generic [ref=f2e36]:
+        - generic [ref=f2e37]:
+          - search [ref=f2e38]:
+            - generic [ref=f2e39]: Search the catalogue
+            - generic [ref=f2e40]:
+              - searchbox "Search the catalogue" [ref=f2e41]
+              - button "Search" [ref=f2e42] [cursor=pointer]
+          - group "Filter by category" [ref=f2e46]:
+            - button "All" [pressed] [ref=f2e47] [cursor=pointer]
+            - button "Fever" [ref=f2e48] [cursor=pointer]
+            - button "Pain Relief" [ref=f2e49] [cursor=pointer]
+            - button "Diabetes" [ref=f2e50] [cursor=pointer]
+            - button "Heart" [ref=f2e51] [cursor=pointer]
+            - button "Allergy" [ref=f2e52] [cursor=pointer]
+            - button "Digestion" [ref=f2e53] [cursor=pointer]
+            - button "Antibiotic" [ref=f2e54] [cursor=pointer]
+            - button "Supplement" [ref=f2e55] [cursor=pointer]
+            - button "Cardiology" [ref=f2e56] [cursor=pointer]
+            - button "Cold & Cough" [ref=f2e57] [cursor=pointer]
+            - button "Respiratory" [ref=f2e58] [cursor=pointer]
+            - button "Devices" [ref=f2e59] [cursor=pointer]
+            - button "First Aid" [ref=f2e60] [cursor=pointer]
+            - button "Eye Care" [ref=f2e61] [cursor=pointer]
+          - generic [ref=f2e62]:
+            - status [ref=f2e63]: Showing 1–8 of 24 products
+            - generic [ref=f2e64]:
+              - generic [ref=f2e65]: Sort by
+              - combobox "Sort by" [ref=f2e66]:
+                - option "Featured" [selected]
+                - 'option "Price: low to high"'
+                - 'option "Price: high to low"'
+                - option "Customer rating"
+                - 'option "Name: A to Z"'
+          - generic [ref=f2e67]:
+            - article [ref=f2e68]:
+              - generic [ref=f2e69]:
+                - link [aria-hidden] [ref=f2e70] [cursor=pointer]:
+                  - /url: product.html?id=p3
+                - generic [ref=f2e72]: Best seller
+                - button "Save Vitamin C 1000mg to wishlist" [ref=f2e74] [cursor=pointer]
+              - generic [ref=f2e77]:
+                - generic [ref=f2e78]: Supplement
+                - heading [level=3] [ref=f2e79]:
+                  - link "Vitamin C 1000mg" [ref=f2e80] [cursor=pointer]:
+                    - /url: product.html?id=p3
+                - generic [ref=f2e81]: Tablets - 60 Count
+                - generic [ref=f2e82]: 4.9 (210)
+                - generic [ref=f2e95]: $8.00
+              - button "Add to cart" [ref=f2e98] [cursor=pointer]
+            - article [ref=f2e103]:
+              - generic [ref=f2e104]:
+                - link [aria-hidden] [ref=f2e105] [cursor=pointer]:
+                  - /url: product.html?id=p6
+                - generic [ref=f2e107]: Best seller
+                - button "Save Dolo 650 to wishlist" [ref=f2e109] [cursor=pointer]
+              - generic [ref=f2e112]:
+                - generic [ref=f2e113]: Pain Relief
+                - heading [level=3] [ref=f2e114]:
+                  - link "Dolo 650" [ref=f2e115] [cursor=pointer]:
+                    - /url: product.html?id=p6
+                - generic [ref=f2e116]: Tablets - 10 Count
+                - generic [ref=f2e117]: 4.9 (150)
+                - generic [ref=f2e130]:
+                  - generic [ref=f2e131]: $30.91
+                  - generic [ref=f2e132]: $33.00
+              - button "Add to cart" [ref=f2e134] [cursor=pointer]
+            - article [ref=f2e139]:
+              - generic [ref=f2e140]:
+                - link [aria-hidden] [ref=f2e141] [cursor=pointer]:
+                  - /url: product.html?id=p11
+                - generic [ref=f2e143]:
+                  - generic [ref=f2e144]: Best seller
+                  - generic [ref=f2e145]: Generic
+                - button "Save Aspirin 75mg to wishlist" [ref=f2e146] [cursor=pointer]
+              - generic [ref=f2e149]:
+                - generic [ref=f2e150]: Heart
+                - heading [level=3] [ref=f2e151]:
+                  - link "Aspirin 75mg" [ref=f2e152] [cursor=pointer]:
+                    - /url: product.html?id=p11
+                - generic [ref=f2e153]: Tablets - 28 Count
+                - generic [ref=f2e154]: 4.9 (520)
+                - generic [ref=f2e167]: $4.50
+              - button "Add to cart" [ref=f2e170] [cursor=pointer]
+            - article [ref=f2e175]:
+              - generic [ref=f2e176]:
+                - link [aria-hidden] [ref=f2e177] [cursor=pointer]:
+                  - /url: product.html?id=p17
+                - generic [ref=f2e179]:
+                  - generic [ref=f2e180]: Best seller
+                  - generic [ref=f2e181]: Rx required
+                - button "Save Salbutamol Inhaler 100mcg to wishlist" [ref=f2e182] [cursor=pointer]
+              - generic [ref=f2e185]:
+                - generic [ref=f2e186]: Respiratory
+                - heading [level=3] [ref=f2e187]:
+                  - link "Salbutamol Inhaler 100mcg" [ref=f2e188] [cursor=pointer]:
+                    - /url: product.html?id=p17
+                - generic [ref=f2e189]: Inhaler - 200 Doses
+                - generic [ref=f2e190]: 4.9 (402)
+                - generic [ref=f2e203]: $26.90
+              - button "Add to cart" [ref=f2e206] [cursor=pointer]
+            - article [ref=f2e211]:
+              - generic [ref=f2e212]:
+                - link [aria-hidden] [ref=f2e213] [cursor=pointer]:
+                  - /url: product.html?id=p5
+                - generic [ref=f2e215]: Best seller
+                - button "Save Crocin Advance to wishlist" [ref=f2e217] [cursor=pointer]
+              - generic [ref=f2e220]:
+                - generic [ref=f2e221]: Pain Relief
+                - heading [level=3] [ref=f2e222]:
+                  - link "Crocin Advance" [ref=f2e223] [cursor=pointer]:
+                    - /url: product.html?id=p5
+                - generic [ref=f2e224]: Tablets - 15 Count
+                - generic [ref=f2e225]: 4.8 (99)
+                - generic [ref=f2e238]:
+                  - generic [ref=f2e239]: $38.50
+                  - generic [ref=f2e240]: $45.00
+              - button "Add to cart" [ref=f2e242] [cursor=pointer]
+            - article [ref=f2e247]:
+              - generic [ref=f2e248]:
+                - link [aria-hidden] [ref=f2e249] [cursor=pointer]:
+                  - /url: product.html?id=p15
+                - generic [ref=f2e251]:
+                  - generic [ref=f2e252]: Best seller
+                  - generic [ref=f2e253]: Generic
+                - button "Save ORS Hydration Sachets to wishlist" [ref=f2e254] [cursor=pointer]
+              - generic [ref=f2e257]:
+                - generic [ref=f2e258]: Digestion
+                - heading [level=3] [ref=f2e259]:
+                  - link "ORS Hydration Sachets" [ref=f2e260] [cursor=pointer]:
+                    - /url: product.html?id=p15
+                - generic [ref=f2e261]: Sachets - 10 Count
+                - generic [ref=f2e262]: 4.8 (275)
+                - generic [ref=f2e275]:
+                  - generic [ref=f2e276]: $7.20
+                  - generic [ref=f2e277]: $8.50
+              - button "Add to cart" [ref=f2e279] [cursor=pointer]
+            - article [ref=f2e284]:
+              - generic [ref=f2e285]:
+                - link [aria-hidden] [ref=f2e286] [cursor=pointer]:
+                  - /url: product.html?id=p24
+                - generic [ref=f2e288]: Best seller
+                - button "Save Multivitamin Gummies to wishlist" [ref=f2e290] [cursor=pointer]
+              - generic [ref=f2e293]:
+                - generic [ref=f2e294]: Supplement
+                - heading [level=3] [ref=f2e295]:
+                  - link "Multivitamin Gummies" [ref=f2e296] [cursor=pointer]:
+                    - /url: product.html?id=p24
+                - generic [ref=f2e297]: Gummies - 60 Count
+                - generic [ref=f2e298]: 4.8 (388)
+                - generic [ref=f2e311]:
+                  - generic [ref=f2e312]: $17.50
+                  - generic [ref=f2e313]: $21.00
+              - button "Add to cart" [ref=f2e315] [cursor=pointer]
+            - article [ref=f2e320]:
+              - generic [ref=f2e321]:
+                - link [aria-hidden] [ref=f2e322] [cursor=pointer]:
+                  - /url: product.html?id=p20
+                - generic [ref=f2e324]: Best seller
+                - button "Save Blood Pressure Monitor to wishlist" [ref=f2e326] [cursor=pointer]
+              - generic [ref=f2e329]:
+                - generic [ref=f2e330]: Devices
+                - heading [level=3] [ref=f2e331]:
+                  - link "Blood Pressure Monitor" [ref=f2e332] [cursor=pointer]:
+                    - /url: product.html?id=p20
+                - generic [ref=f2e333]: Device - 1 Unit
+                - generic [ref=f2e334]: 4.7 (291)
+                - generic [ref=f2e347]:
+                  - generic [ref=f2e348]: $59.00
+                  - generic [ref=f2e349]: $72.00
+              - button "Add to cart" [ref=f2e351] [cursor=pointer]
+          - navigation "Pagination" [ref=f2e356]:
+            - button "Previous" [disabled] [ref=f2e357]
+            - button "Page 1" [pressed] [ref=f2e358] [cursor=pointer]: "1"
+            - button "Page 2" [ref=f2e359] [cursor=pointer]: "2"
+            - button "Page 3" [ref=f2e360] [cursor=pointer]: "3"
+            - button "Next" [ref=f2e361] [cursor=pointer]
+        - complementary "Filters" [ref=f2e362]:
+          - generic [ref=f2e363]:
+            - generic [ref=f2e364]:
+              - heading "Filters" [level=2] [ref=f2e365]
+              - button "Clear all" [ref=f2e366] [cursor=pointer]
+            - generic [ref=f2e367]:
+              - group "Price range" [ref=f2e368]:
+                - generic [ref=f2e370]:
+                  - generic [ref=f2e371]:
+                    - generic [ref=f2e372]: Min price
+                    - spinbutton "Min price" [ref=f2e373]
+                  - generic [ref=f2e374]:
+                    - generic [ref=f2e375]: Max price
+                    - spinbutton "Max price" [ref=f2e376]
+              - group "Availability" [ref=f2e377]:
+                - generic [ref=f2e379]:
+                  - generic [ref=f2e380] [cursor=pointer]:
+                    - checkbox "Prescription only" [ref=f2e381]
+                    - generic [ref=f2e382]: Prescription only
+                  - generic [ref=f2e383] [cursor=pointer]:
+                    - checkbox "Generic medicines" [ref=f2e384]
+                    - generic [ref=f2e385]: Generic medicines
+                  - generic [ref=f2e386] [cursor=pointer]:
+                    - checkbox "Best sellers" [ref=f2e387]
+                    - generic [ref=f2e388]: Best sellers
+                  - generic [ref=f2e389] [cursor=pointer]:
+                    - checkbox "On sale" [ref=f2e390]
+                    - generic [ref=f2e391]: On sale
+              - group "Minimum rating" [ref=f2e392]:
+                - generic [ref=f2e394]:
+                  - generic [ref=f2e395]: Minimum rating
+                  - combobox "Minimum rating" [ref=f2e396]:
+                    - option "Any rating" [selected]
+                    - option "4.0 and above"
+                    - option "4.5 and above"
+                    - option "4.8 and above"
+          - generic [ref=f2e398]:
+            - heading "Need help choosing?" [level=3] [ref=f2e399]
+            - paragraph [ref=f2e400]: Our pharmacists answer questions about interactions, dosage and substitutes.
+            - link "Talk to a pharmacist" [ref=f2e401] [cursor=pointer]:
+              - /url: "#advice"
+  - contentinfo [ref=f2e402]:
+    - generic [ref=f2e403]:
+      - generic [ref=f2e404]:
+        - generic [ref=f2e405]:
+          - link "MediShop by Way2Automation" [ref=f2e406] [cursor=pointer]:
+            - /url: home.html
+            - generic [ref=f2e407]:
+              - generic [ref=f2e408]: MediShop
+              - generic [ref=f2e409]: by Way2Automation
+          - paragraph [ref=f2e410]: A practice pharmacy storefront built for teaching UI test automation. No real medicines, payments or personal data are involved.
+        - generic [ref=f2e411]:
+          - heading "Shop" [level=4] [ref=f2e412]
+          - list [ref=f2e413]:
+            - listitem [ref=f2e414]:
+              - link "All medicines" [ref=f2e415] [cursor=pointer]:
+                - /url: products.html
+            - listitem [ref=f2e416]:
+              - link "Pain relief" [ref=f2e417] [cursor=pointer]:
+                - /url: products.html?category=Pain%20Relief
+            - listitem [ref=f2e418]:
+              - link "Devices" [ref=f2e419] [cursor=pointer]:
+                - /url: products.html?category=Devices
+            - listitem [ref=f2e420]:
+              - link "Best value" [ref=f2e421] [cursor=pointer]:
+                - /url: products.html?sort=price-asc
+        - generic [ref=f2e422]:
+          - heading "Account" [level=4] [ref=f2e423]
+          - list [ref=f2e424]:
+            - listitem [ref=f2e425]:
+              - link "My profile" [ref=f2e426] [cursor=pointer]:
+                - /url: profile.html
+            - listitem [ref=f2e427]:
+              - link "Order history" [ref=f2e428] [cursor=pointer]:
+                - /url: orders.html
+            - listitem [ref=f2e429]:
+              - link "My prescriptions" [ref=f2e430] [cursor=pointer]:
+                - /url: prescriptions.html
+            - listitem [ref=f2e431]:
+              - link "Payment methods" [ref=f2e432] [cursor=pointer]:
+                - /url: payment-methods.html
+            - listitem [ref=f2e433]:
+              - link "Delivery addresses" [ref=f2e434] [cursor=pointer]:
+                - /url: addresses.html
+            - listitem [ref=f2e435]:
+              - link "Settings" [ref=f2e436] [cursor=pointer]:
+                - /url: settings.html
+        - generic [ref=f2e437]:
+          - heading "Practice" [level=4] [ref=f2e438]
+          - list [ref=f2e439]:
+            - listitem [ref=f2e440]:
+              - link "Locator reference" [ref=f2e441] [cursor=pointer]:
+                - /url: locators.html
+            - listitem [ref=f2e442]:
+              - link "Way2Automation" [ref=f2e443] [cursor=pointer]:
+                - /url: https://www.way2automation.com
+            - listitem [ref=f2e444]:
+              - button "Reset demo data" [ref=f2e445] [cursor=pointer]
+      - generic [ref=f2e446]:
+        - generic [ref=f2e447]: © 2026 MediShop demo · Built by Way2Automation for automation training
+        - generic [ref=f2e448]: Web v1.0.0

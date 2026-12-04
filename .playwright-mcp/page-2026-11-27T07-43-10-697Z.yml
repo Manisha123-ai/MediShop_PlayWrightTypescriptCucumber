@@ -1,0 +1,263 @@
+- generic [active] [ref=f6e1]:
+  - link "Skip to main content" [ref=f6e2] [cursor=pointer]:
+    - /url: "#main_content"
+  - banner [ref=f6e3]:
+    - generic [ref=f6e4]:
+      - link "MediShop home" [ref=f6e5] [cursor=pointer]:
+        - /url: home.html
+        - generic [ref=f6e6]:
+          - generic [ref=f6e7]: MediShop
+          - generic [ref=f6e8]: by Way2Automation
+      - search [ref=f6e9]:
+        - generic [ref=f6e10]: Search medicines
+        - searchbox "Search medicines" [ref=f6e11]
+      - navigation "Primary" [ref=f6e12]:
+        - link "Home" [ref=f6e13] [cursor=pointer]:
+          - /url: home.html
+        - link "Shop" [ref=f6e14] [cursor=pointer]:
+          - /url: products.html
+        - link "Orders" [ref=f6e15] [cursor=pointer]:
+          - /url: orders.html
+        - link "Wellness" [ref=f6e16] [cursor=pointer]:
+          - /url: wellness.html
+      - generic [ref=f6e17]:
+        - link "Shopping cart, 2 items" [ref=f6e18] [cursor=pointer]:
+          - /url: cart.html
+          - generic [ref=f6e23]: "2"
+        - button "Account menu for Rahul Arora" [ref=f6e25] [cursor=pointer]: RA
+  - main [ref=f6e26]:
+    - generic [ref=f6e27]:
+      - navigation "Breadcrumb" [ref=f6e28]:
+        - list [ref=f6e29]:
+          - listitem [ref=f6e30]:
+            - link "Home" [ref=f6e31] [cursor=pointer]:
+              - /url: home.html
+          - listitem [ref=f6e32]:
+            - text: /
+            - link "Cart" [ref=f6e33] [cursor=pointer]:
+              - /url: cart.html
+          - listitem [ref=f6e34]:
+            - text: /
+            - generic [ref=f6e35]: Checkout
+      - generic [ref=f6e36]:
+        - heading "Checkout" [level=1] [ref=f6e37]
+        - paragraph [ref=f6e38]: Confirm where the order goes and how you’d like to pay.
+      - list [ref=f6e39]:
+        - listitem [ref=f6e40]:
+          - generic [ref=f6e41]: "1"
+          - text: Cart
+        - listitem [aria-hidden] [ref=f6e42]
+        - listitem [ref=f6e43]:
+          - generic [ref=f6e44]: "2"
+          - text: Delivery & payment
+        - listitem [aria-hidden] [ref=f6e45]
+        - listitem [ref=f6e46]:
+          - generic [ref=f6e47]: "3"
+          - text: Confirmation
+      - generic [ref=f6e49]:
+        - generic [ref=f6e50]:
+          - region "Delivery address" [ref=f6e51]:
+            - generic [ref=f6e52]:
+              - heading "Delivery address" [level=2] [ref=f6e53]
+              - link "Manage addresses" [ref=f6e54] [cursor=pointer]:
+                - /url: addresses.html
+            - group "New delivery address" [ref=f6e56]:
+              - generic [ref=f6e58]:
+                - generic [ref=f6e59]:
+                  - generic [ref=f6e60]: Full name
+                  - textbox "Full name" [ref=f6e61]:
+                    - /placeholder: Rahul Arora
+                    - text: Rahul Arora
+                - generic [ref=f6e62]:
+                  - generic [ref=f6e63]: Mobile number
+                  - textbox "Mobile number" [ref=f6e64]:
+                    - /placeholder: +1 555 019 2834
+                    - text: +1 (555) 019-2834
+                - generic [ref=f6e65]:
+                  - generic [ref=f6e66]: House no., building, street, area
+                  - textbox "House no., building, street, area" [ref=f6e67]:
+                    - /placeholder: 42 Willow Court, Sector 21
+                - generic [ref=f6e68]:
+                  - generic [ref=f6e69]: City
+                  - textbox "City" [ref=f6e70]:
+                    - /placeholder: Chandigarh
+                - generic [ref=f6e71]:
+                  - generic [ref=f6e72]: State
+                  - textbox "State" [ref=f6e73]:
+                    - /placeholder: Punjab
+                - generic [ref=f6e74]:
+                  - generic [ref=f6e75]: Pincode
+                  - textbox "Pincode" [ref=f6e76]:
+                    - /placeholder: "160022"
+                - generic [ref=f6e77]:
+                  - generic [ref=f6e78]: Country
+                  - combobox "Country" [ref=f6e79]:
+                    - option "India" [selected]
+                    - option "United States"
+                    - option "United Kingdom"
+                    - option "Australia"
+                - generic [ref=f6e80]:
+                  - generic [ref=f6e81]: Delivery notes (optional)
+                  - textbox "Delivery notes (optional)" [ref=f6e82]:
+                    - /placeholder: Gate code, preferred delivery window, safe place...
+                - generic [ref=f6e84] [cursor=pointer]:
+                  - checkbox "Save this address for future orders" [ref=f6e85]
+                  - generic [ref=f6e86]: Save this address for future orders
+          - region "Delivery speed" [ref=f6e87]:
+            - heading "Delivery speed" [level=2] [ref=f6e89]
+            - generic [ref=f6e90]:
+              - generic [ref=f6e91] [cursor=pointer]:
+                - radio "Standard delivery 2 to 3 working days · free over $100 $4.99" [checked] [ref=f6e92]
+                - generic [ref=f6e93]:
+                  - strong [ref=f6e94]: Standard delivery
+                  - text: 2 to 3 working days · free over $100
+                - generic [ref=f6e95]: $4.99
+              - generic [ref=f6e96] [cursor=pointer]:
+                - radio "Express delivery Next working day before 1pm $12.99" [ref=f6e97]
+                - generic [ref=f6e98]:
+                  - strong [ref=f6e99]: Express delivery
+                  - text: Next working day before 1pm
+                - generic [ref=f6e100]: $12.99
+          - region "Payment method" [ref=f6e101]:
+            - heading "Payment method" [level=2] [ref=f6e103]
+            - generic [ref=f6e105]:
+              - radiogroup "Payment method" [ref=f6e106]:
+                - generic [ref=f6e107] [cursor=pointer]:
+                  - radio "Credit / debit card Secure gateway · Visa, Mastercard, Amex" [checked] [ref=f6e108]
+                  - generic [ref=f6e109]:
+                    - strong [ref=f6e110]: Credit / debit card
+                    - text: Secure gateway · Visa, Mastercard, Amex
+                - generic [ref=f6e111] [cursor=pointer]:
+                  - radio "UPI app Google Pay, PhonePe, Paytm" [ref=f6e112]
+                  - generic [ref=f6e113]:
+                    - strong [ref=f6e114]: UPI app
+                    - text: Google Pay, PhonePe, Paytm
+                - generic [ref=f6e115] [cursor=pointer]:
+                  - radio "Cash on delivery Pay when you receive the order" [ref=f6e116]
+                  - generic [ref=f6e117]:
+                    - strong [ref=f6e118]: Cash on delivery
+                    - text: Pay when you receive the order
+              - generic [ref=f6e119]:
+                - generic [ref=f6e120]:
+                  - generic [ref=f6e121]:
+                    - generic [ref=f6e122]: Card number
+                    - textbox "Card number" [ref=f6e123]:
+                      - /placeholder: 4242 4242 4242 4242
+                  - generic [ref=f6e124]:
+                    - generic [ref=f6e125]: Expiry date
+                    - textbox "Expiry date" [ref=f6e126]:
+                      - /placeholder: MM/YY
+                  - generic [ref=f6e127]:
+                    - generic [ref=f6e128]: CVV
+                    - textbox "CVV" [ref=f6e129]:
+                      - /placeholder: "123"
+                  - generic [ref=f6e130]:
+                    - generic [ref=f6e131]: Name on card
+                    - textbox "Name on card" [ref=f6e132]:
+                      - /placeholder: RAHUL ARORA
+                - paragraph [ref=f6e133]:
+                  - text: Test card
+                  - code [ref=f6e134]: 4242 4242 4242 4242
+                  - text: ", any future expiry, any CVV. No payment is taken."
+        - complementary [ref=f6e135]:
+          - generic [ref=f6e136]:
+            - generic [ref=f6e137]:
+              - heading "Order summary" [level=2] [ref=f6e138]
+              - link "Edit" [ref=f6e139] [cursor=pointer]:
+                - /url: cart.html
+            - generic [ref=f6e140]:
+              - list [ref=f6e141]:
+                - listitem [ref=f6e142]:
+                  - generic [ref=f6e143]:
+                    - strong [ref=f6e144]: Vitamin C 1000mg
+                    - text: Qty 1
+                  - generic [ref=f6e145]: $8.00
+                - listitem [ref=f6e146]:
+                  - generic [ref=f6e147]:
+                    - strong [ref=f6e148]: Dolo 650
+                    - text: Qty 1
+                  - generic [ref=f6e149]: $30.91
+              - generic [ref=f6e150]:
+                - generic [ref=f6e151]:
+                  - term [ref=f6e152]: Subtotal
+                  - definition [ref=f6e153]: $38.91
+                - generic [ref=f6e154]:
+                  - term [ref=f6e155]: Shipping
+                  - definition [ref=f6e156]: $4.99
+                - generic [ref=f6e157]:
+                  - term [ref=f6e158]: Tax (8%)
+                  - definition [ref=f6e159]: $3.11
+                - generic [ref=f6e160]:
+                  - term [ref=f6e161]: Total
+                  - definition [ref=f6e162]: $47.01
+              - generic [ref=f6e163]:
+                - generic [ref=f6e164]:
+                  - strong [ref=f6e165]: Prescription
+                  - link "My prescriptions" [ref=f6e166] [cursor=pointer]:
+                    - /url: prescriptions.html
+                - paragraph [ref=f6e167]: No prescription-only items in this order.
+              - generic [ref=f6e169] [cursor=pointer]:
+                - checkbox "I confirm the prescription details are accurate and accept the terms of sale." [ref=f6e170]
+                - generic [ref=f6e171]: I confirm the prescription details are accurate and accept the terms of sale.
+              - button "Place order" [ref=f6e172] [cursor=pointer]
+              - paragraph [ref=f6e173]: Demo environment — no real payment is processed.
+  - contentinfo [ref=f6e174]:
+    - generic [ref=f6e175]:
+      - generic [ref=f6e176]:
+        - generic [ref=f6e177]:
+          - link "MediShop by Way2Automation" [ref=f6e178] [cursor=pointer]:
+            - /url: home.html
+            - generic [ref=f6e179]:
+              - generic [ref=f6e180]: MediShop
+              - generic [ref=f6e181]: by Way2Automation
+          - paragraph [ref=f6e182]: A practice pharmacy storefront built for teaching UI test automation. No real medicines, payments or personal data are involved.
+        - generic [ref=f6e183]:
+          - heading "Shop" [level=4] [ref=f6e184]
+          - list [ref=f6e185]:
+            - listitem [ref=f6e186]:
+              - link "All medicines" [ref=f6e187] [cursor=pointer]:
+                - /url: products.html
+            - listitem [ref=f6e188]:
+              - link "Pain relief" [ref=f6e189] [cursor=pointer]:
+                - /url: products.html?category=Pain%20Relief
+            - listitem [ref=f6e190]:
+              - link "Devices" [ref=f6e191] [cursor=pointer]:
+                - /url: products.html?category=Devices
+            - listitem [ref=f6e192]:
+              - link "Best value" [ref=f6e193] [cursor=pointer]:
+                - /url: products.html?sort=price-asc
+        - generic [ref=f6e194]:
+          - heading "Account" [level=4] [ref=f6e195]
+          - list [ref=f6e196]:
+            - listitem [ref=f6e197]:
+              - link "My profile" [ref=f6e198] [cursor=pointer]:
+                - /url: profile.html
+            - listitem [ref=f6e199]:
+              - link "Order history" [ref=f6e200] [cursor=pointer]:
+                - /url: orders.html
+            - listitem [ref=f6e201]:
+              - link "My prescriptions" [ref=f6e202] [cursor=pointer]:
+                - /url: prescriptions.html
+            - listitem [ref=f6e203]:
+              - link "Payment methods" [ref=f6e204] [cursor=pointer]:
+                - /url: payment-methods.html
+            - listitem [ref=f6e205]:
+              - link "Delivery addresses" [ref=f6e206] [cursor=pointer]:
+                - /url: addresses.html
+            - listitem [ref=f6e207]:
+              - link "Settings" [ref=f6e208] [cursor=pointer]:
+                - /url: settings.html
+        - generic [ref=f6e209]:
+          - heading "Practice" [level=4] [ref=f6e210]
+          - list [ref=f6e211]:
+            - listitem [ref=f6e212]:
+              - link "Locator reference" [ref=f6e213] [cursor=pointer]:
+                - /url: locators.html
+            - listitem [ref=f6e214]:
+              - link "Way2Automation" [ref=f6e215] [cursor=pointer]:
+                - /url: https://www.way2automation.com
+            - listitem [ref=f6e216]:
+              - button "Reset demo data" [ref=f6e217] [cursor=pointer]
+      - generic [ref=f6e218]:
+        - generic [ref=f6e219]: © 2026 MediShop demo · Built by Way2Automation for automation training
+        - generic [ref=f6e220]: Web v1.0.0

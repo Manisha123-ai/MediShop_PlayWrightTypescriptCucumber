@@ -1,0 +1,37 @@
+
+{
+  "default": {
+    "paths": [
+      "features/**/*.feature"
+    ],
+    "requireModule": [
+      "tsx/cjs"
+    ],
+    "require": [
+      "stepDefinitions/**/*.ts",
+      "utils/**/*.ts"
+    ],
+    "format": [
+      "progress",
+      "html:cucumber-report.html",
+      "allure-cucumberjs/reporter"
+    ],
+    "formatOptions": {
+      "resultsDir": "allure-results",
+      "environmentInfo": {
+        "Application": "MediShop Web Application",
+        "Environment": "Demo",
+        "Automation Tool": "Playwright",
+        "Programming Language": "TypeScript",
+        "Framework": "Cucumber BDD",
+        "Design Pattern": "Page Object Model",
+        "Operating System": "Windows 11",
+        "Supported Browsers": "Chrome, Firefox, WebKit",
+        "Default Browser": "Google Chrome",
+        "Test Data Management": "JSON and Faker",
+        "Testing Type": "Functional Regression Testing"
+      }
+    },
+    "publish": false
+  }
+}
